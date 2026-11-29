@@ -86,6 +86,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .chip { display: inline-block; font-size: .72rem; font-weight: 700; padding: .1rem .55rem; border-radius: 999px; letter-spacing: .03em; }
 .chip.shikumi { background: var(--accent-soft); color: var(--accent); }
 .chip.jisseki { background: var(--ochre-soft); color: var(--ochre); }
+.chip.auto { background: var(--bg); color: var(--muted); border: 1px solid var(--line); font-weight: 500; }
 .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin: 0; border-block: 1px solid var(--line); padding-block: .7rem; }
 .stats div { min-width: 0; }
 .stats dt { font-size: .7rem; color: var(--muted); }
@@ -282,7 +283,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:49%"></span></div><div class="pbar-ends"><span>8.6倍</span><span>14.5倍</span></div></div><span class="verdict mid">今 11.5倍・真ん中</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（1 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・8月に上期の利益予想を32%上方修正。下方修正は見つからない</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 59%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -20.2%・今年の値幅の下から7%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（1 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・8月に上期の利益予想を32%上方修正。下方修正は見つからない</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 59%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -20.2%・今年の値幅の下から7%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>3,225円</b><span class="muted small">今より -3%</span></div>
@@ -322,7 +323,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:49%"></span></div><div class="pbar-ends"><span>9.7倍</span><span>15.0倍</span></div></div><span class="verdict mid">今 12.3倍・真ん中</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・11月の中間決算は営業利益+26%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 63%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -8.2%・今年の値幅の下から5%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・11月の中間決算は営業利益+26%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 63%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -8.2%・今年の値幅の下から5%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>1,535円</b><span class="muted small">今より -1%</span></div>
@@ -362,7 +363,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:60%"></span></div><div class="pbar-ends"><span>6.6倍</span><span>12.6倍</span></div></div><span class="verdict mid">今 10.2倍・真ん中</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（1 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・中間決算は営業利益+4%。前期（26年3月期）は減益だった</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 53%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -12.9%・今年の値幅の下から6%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（1 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・中間決算は営業利益+4%。前期（26年3月期）は減益だった</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 53%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -12.9%・今年の値幅の下から6%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>2,254円</b><span class="muted small">今より -3%</span></div>
@@ -402,7 +403,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:38%"></span></div><div class="pbar-ends"><span>8.0倍</span><span>9.7倍</span></div></div><span class="verdict mid">今 8.6倍・真ん中</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・上期は売上が前年並み。通期の売上見通しは下げたが、営業利益の計画は据え置き</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 42%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -8.4%・今年の値幅の下から11%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・上期は売上が前年並み。通期の売上見通しは下げたが、営業利益の計画は据え置き</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 42%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -8.4%・今年の値幅の下から11%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>2,110円</b><span class="muted small">今より -3%</span></div>
@@ -442,7 +443,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar over"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:100%"></span></div><div class="pbar-ends"><span>9.6倍</span><span>13.5倍</span></div></div><span class="verdict warn">今 14.4倍・過去より高い</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（1 / 3）</span><ul><li class="hit"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまる・上期の経常利益は-9%。通期も-14%の減益計画</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 70%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 +4.6%・今年の値幅の下から85%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（1 / 3）</span><ul><li class="hit"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまる・上期の経常利益は-9%。通期も-14%の減益計画</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 70%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 +4.6%・今年の値幅の下から85%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>1,260円</b><span class="muted small">今より -24%</span></div>
@@ -486,7 +487,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:59%"></span></div><div class="pbar-ends"><span>9.4倍</span><span>16.8倍</span></div></div><span class="verdict mid">今 13.8倍・真ん中</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（2 / 3）</span><ul><li class="hit"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまる・7〜9月の経常利益が-33%（11/6 発表）</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 71%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -13.5%・今年の値幅の下から14%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（2 / 3）</span><ul><li class="hit"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまる・7〜9月の経常利益が-33%（11/6 発表）</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 71%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -13.5%・今年の値幅の下から14%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>3,070円</b><span class="muted small">今より -5%</span></div>
@@ -526,7 +527,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:37%"></span></div><div class="pbar-ends"><span>14.5倍</span><span>20.2倍</span></div></div><span class="verdict mid">今 16.6倍・真ん中</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（3 / 3）</span><ul><li class="hit"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまる・10/27 に営業利益見通しを240億円→200億円に下方修正</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまる・配当の重さ 86%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -12.6%・今年の値幅の下から8%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（3 / 3）</span><ul><li class="hit"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまる・10/27 に営業利益見通しを240億円→200億円に下方修正</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまる・配当の重さ 86%</span></span></li><li class="hit"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまる・3か月 -12.6%・今年の値幅の下から8%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>3,419円</b><span class="muted small">今より -2%</span></div>
@@ -566,7 +567,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar over"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:100%"></span></div><div class="pbar-ends"><span>9.9倍</span><span>12.8倍</span></div></div><span class="verdict warn">今 14.3倍・過去より高い</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・1〜9月の経常利益は+23%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 49%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -12.8%・今年の値幅の下から41%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・1〜9月の経常利益は+23%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 49%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -12.8%・今年の値幅の下から41%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-27 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>1,024円</b><span class="muted small">今より -19%</span></div>
@@ -606,7 +607,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar under"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:0%"></span></div><div class="pbar-ends"><span>10.9倍</span><span>13.2倍</span></div></div><span class="verdict ok">今 10.7倍・過去より低い</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・第3四半期までの経常利益は+4%。通期計画は据え置き（進み具合は4割で例年より遅い）</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 51%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -8.9%・今年の値幅の下から18%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・第3四半期までの経常利益は+4%。通期計画は据え置き（進み具合は4割で例年より遅い）</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 51%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -8.9%・今年の値幅の下から18%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-29 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>1,515円</b><span class="muted small">今より -4%</span></div>
@@ -646,7 +647,7 @@ td.why { color: var(--muted); }
         <div class="pc"><span class="label">高値掴みか ②　利益に対する株価（PER）は過去のどこか</span><div class="pbar under"><div class="pbar-track"><span class="pbar-mid"></span><span class="pbar-mark" style="left:0%"></span></div><div class="pbar-ends"><span>10.7倍</span><span>14.6倍</span></div></div><span class="verdict ok">今 10.7倍・過去より低い</span></div>
       </div>
     </div>
-    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・第1四半期の経常利益は+63%。通期計画（+4%）は据え置き。上期の実績は未確認</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 50%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -9.1%・今年の値幅の下から12%</span></span></li></ul></div>
+    <div class="signals"><span class="label">さらに下がりうる材料（0 / 3）</span><ul><li class="miss"><span class="dot" aria-hidden="true"></span><span>直近の決算で、減益か業績予想の下方修正がある<span class="sig-note">当てはまらない・第1四半期の経常利益は+63%。通期計画（+4%）は据え置き。上期の実績は未確認</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>今の配当が利益の75%を超えている<span class="sig-note">当てはまらない・配当の重さ 50%</span></span></li><li class="miss"><span class="dot" aria-hidden="true"></span><span>3か月で10%以上下げ、今年の安値の近くにいる<span class="sig-note">当てはまらない・3か月 -9.1%・今年の値幅の下から12%</span></span></li></ul><span class="muted small">決算の内容は 2026-11-29 に確かめたもの</span></div>
     <div class="watch"><span class="label">ウォッチリストの目安</span>
       <div class="watch-row">
         <div><span class="w-k">今年の安値</span><b>1,164円</b><span class="muted small">今より -2%</span></div>
@@ -673,10 +674,11 @@ td.why { color: var(--muted); }
     <div><h2>数字の出どころ</h2>
       <ul>
         <li>10年分の売上・EPS・営業利益率・自己資本比率・配当: 週次スクリーニングの Excel（IR Bank の年次データ、2026-11-29 取得）。年率は最初の年と最後の年の比から計算。</li>
-        <li>利回り: 同じ Excel の予想配当利回り。特別・記念配当を含む会社がある（NCD・オークネットは解説を参照）。</li>
+        <li>利回り: 同じ Excel の予想配当利回り。特別・記念配当を含む会社がある（各社の解説を参照）。</li>
         <li>「今の配当の重さ」: このページでの計算。何と何を割ったかは、各社の目盛りの下に書いた。</li>
         <li>株価: Yahoo Finance の日足終値（2026-11-27 まで）。過去の PER は各期の平均株価 ÷ その期の EPS。</li>
-        <li>決算の材料: 株探・みんかぶ・ログミーの決算記事と各社の開示（2026年8〜11月）。</li>
+        <li>決算の材料: 株探・みんかぶ・ログミーの決算記事と各社の開示。確かめた日は各社のカードに書いた。</li>
+        <li>このページは、週次リストが届くと自動で作り直している。新しく関門1・2を通った会社の関門3と解説は、AI（Claude）が公開情報を調べて書き、「自動調査」の印を付けている。出典は下の一覧に足す。</li>
         <li>西川ゴム工業は2025年4月の株式分割の影響で、週次データの配当の推移が正しく出ていない。</li>
       </ul>
     </div>
